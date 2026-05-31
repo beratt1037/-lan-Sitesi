@@ -1,0 +1,23 @@
+﻿<?php
+require '../db.php';
+
+try {
+    // DoÄŸru tablo adÄ±: listings
+    // Onay sÃ¼tunu ekliyoruz (VarsayÄ±lan olarak 0 yani onaysÄ±z)
+    $sql = "ALTER TABLE listings ADD COLUMN onay TINYINT DEFAULT 0";
+    $pdo->exec($sql);
+    
+    echo "<div style='background:green; color:white; padding:20px; text-align:center;'>";
+    echo "<h1>âœ… SÃ¼tun Eklendi!</h1>";
+    echo "<p>'listings' tablosuna onay sistemi baÅŸarÄ±yla kuruldu.</p>";
+    echo "</div>";
+    
+} catch(PDOException $e) {
+    // EÄŸer sÃ¼tun zaten varsa hata verir, sorun yok.
+    echo "<div style='background:orange; color:white; padding:20px; text-align:center;'>";
+    echo "<h1>âš ï¸ Bilgi MesajÄ±:</h1>";
+    echo "<p>" . $e->getMessage() . "</p>";
+    echo "<p>EÄŸer 'Duplicate column name' diyorsa sÃ¼tun zaten var demektir, devam edebilirsin.</p>";
+    echo "</div>";
+}
+?>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İnşaat Tycoon v0.1</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding-top: 50px;
+        }
+        .container {
+            background-color: #34495e;
+            width: 300px;
+            margin: 0 auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        button {
+            background-color: #f39c12;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 10px 0;
+            width: 100%;
+        }
+        button:hover { background-color: #e67e22; }
+        button:disabled { background-color: #7f8c8d; cursor: not-allowed; }
+        .stats { margin: 20px 0; font-size: 18px; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>🏗️ İnşaat Şirketi</h2>
+        
+        <div class="stats">
+            <p>Bakiye: <strong id="money">0</strong> ₺</p>
+            <p>Saniyelik Gelir: <strong id="income">0</strong> ₺/sn</p>
+        </div>
+
+        <button onclick="work()">Tuğla Taşı (+1 ₺)</button>
+
+        <hr style="border-color: #7f8c8d; margin: 20px 0;">
+
+        <h3>🏢 Yükseltmeler</h3>
+        <p>İşçi Sayısı: <span id="workerCount">0</span></p>
+        <button id="buyWorkerBtn" onclick="buyWorker()">İşçi Kirala (Maliyet: 10 ₺)</button>
+    </div>
+
+    <script>
+        // Oyun değişkenleri
+        let money = 0;
+        let incomePerSecond = 0;
+        
+        let workers = 0;
+        let workerCost = 10;
+
+        // Ekrana yazdıran fonksiyon
+        function updateUI() {
+            document.getElementById("money").innerText = money;
+            document.getElementById("income").innerText = incomePerSecond;
+            document.getElementById("workerCount").innerText = workers;
+            
+            // İşçi butonunun metnini ve durumunu güncelle
+            let workerBtn = document.getElementById("buyWorkerBtn");
+            workerBtn.innerText = `İşçi Kirala (Maliyet: ${workerCost} ₺)`;
+            if (money >= workerCost) {
+                workerBtn.disabled = false;
+            } else {
+                workerBtn.disabled = true;
+            }
+        }
+
+        // Tıklayarak para kazanma
+        function work() {
+            money += 1;
+            updateUI();
+        }
+
+        // İşçi satın alma
+        function buyWorker() {
+            if (money >= workerCost) {
+                money -= workerCost;
+                workers += 1;
+                incomePerSecond += 1; // Her işçi saniyede 1₺ kazandırır
+                workerCost = Math.floor(workerCost * 1.5); // Sonraki işçi %50 daha pahalı
+                updateUI();
+            }
+        }
+
+        // Oyunun zaman döngüsü (Saniyede bir çalışır)
+        setInterval(function() {
+            money += incomePerSecond;
+            updateUI();
+        }, 1000);
+
+        // Başlangıçta ekranı güncelle
+        updateUI();
+    </script>
+
+</body>
+</html>

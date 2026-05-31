@@ -1,0 +1,161 @@
+body {
+    background: #f4f6fa;
+}
+
+.purchase-shell {
+    margin: 34px auto 70px;
+    max-width: 1080px;
+    padding: 0 18px;
+}
+
+.purchase-grid {
+    display: grid;
+    gap: 24px;
+    grid-template-columns: 360px minmax(0, 1fr);
+}
+
+.purchase-summary,
+.purchase-form,
+.purchase-success {
+    background: #fff;
+    border: 1px solid #dde3ee;
+    border-radius: 10px;
+    box-shadow: 0 16px 38px rgba(20, 30, 48, .08);
+    padding: 26px;
+}
+
+.purchase-summary img {
+    background: #f7f9fc;
+    border: 1px solid #edf1f6;
+    border-radius: 8px;
+    display: block;
+    height: 230px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.purchase-summary h1 {
+    font-size: 22px;
+    line-height: 1.25;
+    margin: 18px 0 10px;
+}
+
+.purchase-summary strong {
+    color: #003399;
+    display: block;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.purchase-summary p,
+.purchase-success p {
+    color: #5d6878;
+    line-height: 1.6;
+}
+
+.compose-price {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    color: #344054;
+    margin: 0 0 18px;
+    padding: 12px;
+}
+
+.compose-price strong {
+    color: #003399;
+}
+
+.purchase-form h2 {
+    font-size: 24px;
+    margin: 0 0 20px;
+}
+
+.purchase-form label {
+    color: #3f4858;
+    display: grid;
+    font-size: 13px;
+    font-weight: 900;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.purchase-form input,
+.purchase-form select,
+.purchase-form textarea {
+    border: 1px solid #cfd8e6;
+    border-radius: 6px;
+    font: inherit;
+    min-height: 45px;
+    padding: 0 13px;
+}
+
+.purchase-form textarea {
+    padding: 12px 13px;
+    resize: vertical;
+}
+
+.purchase-form button,
+.purchase-success a {
+    background: #0b63ce;
+    border: 0;
+    border-radius: 6px;
+    color: #fff;
+    display: inline-flex;
+    font: inherit;
+    font-weight: 900;
+    justify-content: center;
+    min-height: 46px;
+    padding: 0 18px;
+    text-decoration: none;
+}
+
+.purchase-form button {
+    cursor: pointer;
+    width: 100%;
+}
+
+.purchase-alert {
+    background: #ffe9ed;
+    border: 1px solid #ffc9d2;
+    border-radius: 6px;
+    color: #bf2337;
+    font-weight: 800;
+    margin-bottom: 15px;
+    padding: 12px;
+}
+
+.purchase-success {
+    margin: 70px auto;
+    max-width: 680px;
+    text-align: center;
+}
+
+.purchase-success i {
+    color: #12844d;
+    font-size: 58px;
+}
+
+.purchase-success h1 {
+    font-size: 30px;
+}
+
+.purchase-success div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.purchase-success a:nth-child(2) {
+    background: #fff;
+    border: 1px solid #cfd8e6;
+    color: #0b63ce;
+}
+
+@media (max-width: 760px) {
+    .purchase-grid {
+        grid-template-columns: 1fr;
+    }
+}

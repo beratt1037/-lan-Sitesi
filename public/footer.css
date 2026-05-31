@@ -1,0 +1,268 @@
+.site-footer {
+    background: #f7f7f7;
+    border-top: 1px solid #ddd;
+    color: #6b7280;
+    font-family: Roboto, Arial, sans-serif;
+    margin-top: 40px;
+}
+
+.footer-shell {
+    margin: 0 auto;
+    max-width: 1250px;
+    padding: 32px 16px 22px;
+}
+
+.footer-columns {
+    display: grid;
+    gap: 38px;
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.footer-columns h4 {
+    color: #4b5563;
+    font-size: 16px;
+    margin: 0 0 14px;
+}
+
+.footer-columns a {
+    color: #7a8492;
+    display: block;
+    font-size: 14px;
+    line-height: 1.9;
+    text-decoration: none;
+}
+
+.footer-columns a:hover {
+    color: #003399;
+}
+
+.footer-support {
+    align-items: center;
+    display: flex;
+    gap: 42px;
+    margin-top: 36px;
+}
+
+.footer-support div {
+    align-items: center;
+    display: grid;
+    gap: 3px 10px;
+    grid-template-columns: 40px auto;
+}
+
+.footer-support i {
+    align-items: center;
+    background: #e63746;
+    border-radius: 50%;
+    color: #fff;
+    display: flex;
+    font-size: 18px;
+    grid-row: span 2;
+    height: 40px;
+    justify-content: center;
+    width: 40px;
+}
+
+.footer-support strong {
+    color: #d93945;
+    font-size: 14px;
+}
+
+.footer-support span {
+    color: #3d4754;
+    font-weight: 700;
+}
+
+.footer-support label {
+    border: 1px solid #ddd;
+    color: #777;
+    margin-left: auto;
+    padding: 7px 14px;
+}
+
+.footer-support select {
+    border: 0;
+    background: transparent;
+    color: #333;
+    font-weight: 700;
+    margin-left: 12px;
+}
+
+.legal-text {
+    border: 1px dashed #d6d6d6;
+    color: #8a93a1;
+    font-size: 12px;
+    line-height: 1.45;
+    margin: 18px 0 14px;
+    padding: 12px;
+}
+
+.copyright {
+    color: #4b5563;
+    font-size: 12px;
+}
+
+.ai-helper {
+    bottom: 24px;
+    font-family: Roboto, Arial, sans-serif;
+    position: fixed;
+    right: 24px;
+    z-index: 1000;
+}
+
+.ai-helper-toggle {
+    background: #fff;
+    border: 1px solid #cfd7e3;
+    border-radius: 10px;
+    box-shadow: 0 10px 28px rgba(31, 41, 55, .22);
+    color: #1f2933;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 13px 18px;
+}
+
+.ai-helper-toggle strong {
+    background: #ffd200;
+    color: #111827;
+    padding: 1px 3px;
+}
+
+.ai-helper-panel {
+    background: #fff;
+    border: 1px solid #d8dee8;
+    border-radius: 8px;
+    bottom: 58px;
+    box-shadow: 0 18px 42px rgba(15, 23, 42, .24);
+    display: none;
+    padding: 14px;
+    position: absolute;
+    right: 0;
+    width: 330px;
+}
+
+.ai-helper.is-open .ai-helper-panel {
+    display: block;
+}
+
+.ai-helper-head {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+.ai-helper-head strong {
+    color: #111827;
+    font-size: 16px;
+}
+
+.ai-helper-head button {
+    background: #f3f4f6;
+    border: 1px solid #d1d5db;
+    cursor: pointer;
+    height: 28px;
+    width: 28px;
+}
+
+.ai-helper-panel p {
+    color: #374151;
+    font-size: 13px;
+    line-height: 1.4;
+    margin: 10px 0;
+}
+
+.ai-helper-log {
+    border: 1px solid #e5e7eb;
+    max-height: 170px;
+    overflow: auto;
+    padding: 8px;
+}
+
+.ai-message {
+    border-radius: 6px;
+    font-size: 12px;
+    line-height: 1.35;
+    margin-bottom: 7px;
+    padding: 7px 9px;
+}
+
+.ai-message-bot {
+    background: #f3f6fb;
+    color: #1f2933;
+}
+
+.ai-message-user {
+    background: #e7f1ff;
+    color: #003399;
+    margin-left: 30px;
+}
+
+.ai-helper textarea {
+    border: 1px solid #cfd7e3;
+    box-sizing: border-box;
+    font: inherit;
+    margin-top: 9px;
+    padding: 8px;
+    resize: vertical;
+    width: 100%;
+}
+
+.ai-helper-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.ai-helper-chips button,
+.ai-helper-actions button {
+    border: 1px solid #cfd7e3;
+    cursor: pointer;
+    font: inherit;
+    padding: 6px 8px;
+}
+
+.ai-helper-chips button {
+    background: #fff;
+    color: #003399;
+}
+
+.ai-helper-actions {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+
+.ai-helper-actions button {
+    background: #2f9be6;
+    color: #fff;
+}
+
+.ai-helper-actions button:first-child {
+    background: #333b51;
+}
+
+@media (max-width: 900px) {
+    .footer-columns {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-support {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .footer-support label {
+        margin-left: 0;
+    }
+
+    .ai-helper {
+        bottom: 14px;
+        right: 14px;
+    }
+
+    .ai-helper-panel {
+        max-width: calc(100vw - 28px);
+        width: 310px;
+    }
+}

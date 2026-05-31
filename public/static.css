@@ -1,0 +1,57 @@
+.static-shell {
+    margin: 28px auto 0;
+    max-width: 1060px;
+    padding: 0 16px;
+}
+
+.static-breadcrumb {
+    align-items: center;
+    color: #7a8492;
+    display: flex;
+    font-size: 13px;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+.static-hero,
+.static-card {
+    background: #fff;
+    border: 1px solid #dedede;
+    margin-bottom: 16px;
+    padding: 28px;
+}
+
+.static-hero p {
+    color: #003399;
+    font-weight: 700;
+    margin: 0 0 8px;
+}
+
+.static-hero h1 {
+    color: #1f2933;
+    font-size: 30px;
+    margin: 0 0 10px;
+}
+
+.static-hero span,
+.static-card p {
+    color: #5f6b7a;
+    line-height: 1.65;
+}
+
+.static-card h2 {
+    font-size: 18px;
+    margin: 0 0 12px;
+}
+
+.static-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.static-links a {
+    border: 1px solid #d8d8d8;
+    color: #003399;
+    padding: 8px 11px;
+}

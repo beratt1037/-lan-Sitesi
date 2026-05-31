@@ -1,0 +1,28 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    RewriteRule ^public/ - [L]
+
+    RewriteCond %{REQUEST_METHOD} GET
+    RewriteRule ^index\.php$ / [R=301,L]
+
+    RewriteCond %{REQUEST_METHOD} GET
+    RewriteRule ^(.+)\.php$ /$1 [R=301,L]
+
+    RewriteCond public/$1 -f
+    RewriteRule ^(.+\.(css|js|jpg|jpeg|png|gif|webp|ico|svg|woff|woff2|ttf|eot|map|txt))$ public/$1 [L,NC]
+
+    RewriteCond %{REQUEST_FILENAME} -f
+    RewriteCond %{REQUEST_URI} \.(css|js|jpg|jpeg|png|gif|webp|ico|svg|woff|woff2|ttf|eot|map|txt)$ [NC]
+    RewriteRule ^ - [L]
+
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteCond %{REQUEST_URI} ^/(uploads|\.well-known)(/|$) [NC]
+    RewriteRule ^ - [L]
+
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteCond %{REQUEST_URI} \.(css|js|jpg|jpeg|png|gif|webp|ico|svg|woff|woff2|ttf|eot|map|txt)$ [NC]
+    RewriteRule ^ - [L]
+
+    RewriteRule ^ public/index.php [L]
+</IfModule>

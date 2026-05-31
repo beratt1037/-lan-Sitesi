@@ -1,0 +1,35 @@
+[Fri May  8 13:26:11 2026] PHP 8.2.12 Development Server (http://127.0.0.1:8095) started
+[Fri May  8 13:26:12 2026] 127.0.0.1:63210 Accepted
+[Fri May  8 13:26:12 2026] PHP Warning:  session_start(): open(C:\xampp\tmp\sess_6jinrju6hu2uljdfjjq8t70lgv, O_RDWR) failed: Permission denied (13) in C:\Users\BENLI\Desktop\site\app\Legacy\index.php on line 3
+[Fri May  8 13:26:12 2026] PHP Warning:  session_start(): Failed to read session data: files (path: C:\xampp\tmp) in C:\Users\BENLI\Desktop\site\app\Legacy\index.php on line 3
+[Fri May  8 13:26:25 2026] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [2002] Hedef makine etkin olarak reddettiğinden bağlantı kurulamadı in C:\Users\BENLI\Desktop\site\app\Legacy\db.php:42
+Stack trace:
+#0 C:\Users\BENLI\Desktop\site\app\Legacy\db.php(42): PDO->__construct('mysql:host=loca...', 'root', Object(SensitiveParameterValue), Array)
+#1 C:\Users\BENLI\Desktop\site\app\Legacy\index.php(6): require('C:\\Users\\BENLI\\...')
+#2 C:\Users\BENLI\Desktop\site\app\Controllers\LegacyPageController.php(22): require('C:\\Users\\BENLI\\...')
+#3 C:\Users\BENLI\Desktop\site\routes\web.php(216): App\Controllers\LegacyPageController->render('index.php')
+#4 [internal function]: {closure}()
+#5 C:\Users\BENLI\Desktop\site\app\Core\Router.php(36): call_user_func(Object(Closure))
+#6 C:\Users\BENLI\Desktop\site\public\index.php(12): App\Core\Router->dispatch('GET', '/')
+#7 C:\Users\BENLI\Desktop\site\index.php(3): require('C:\\Users\\BENLI\\...')
+#8 {main}
+  thrown in C:\Users\BENLI\Desktop\site\app\Legacy\db.php on line 42
+[Fri May  8 13:26:25 2026] 127.0.0.1:63210 [200]: GET / - Uncaught PDOException: SQLSTATE[HY000] [2002] Hedef makine etkin olarak reddettiğinden bağlantı kurulamadı in C:\Users\BENLI\Desktop\site\app\Legacy\db.php:42
+Stack trace:
+#0 C:\Users\BENLI\Desktop\site\app\Legacy\db.php(42): PDO->__construct('mysql:host=loca...', 'root', Object(SensitiveParameterValue), Array)
+#1 C:\Users\BENLI\Desktop\site\app\Legacy\index.php(6): require('C:\\Users\\BENLI\\...')
+#2 C:\Users\BENLI\Desktop\site\app\Controllers\LegacyPageController.php(22): require('C:\\Users\\BENLI\\...')
+#3 C:\Users\BENLI\Desktop\site\routes\web.php(216): App\Controllers\LegacyPageController->render('index.php')
+#4 [internal function]: {closure}()
+#5 C:\Users\BENLI\Desktop\site\app\Core\Router.php(36): call_user_func(Object(Closure))
+#6 C:\Users\BENLI\Desktop\site\public\index.php(12): App\Core\Router->dispatch('GET', '/')
+#7 C:\Users\BENLI\Desktop\site\index.php(3): require('C:\\Users\\BENLI\\...')
+#8 {main}
+  thrown in C:\Users\BENLI\Desktop\site\app\Legacy\db.php on line 42
+[Fri May  8 13:26:25 2026] 127.0.0.1:63210 Closing
+[Fri May  8 13:26:25 2026] 127.0.0.1:63215 Accepted
+[Fri May  8 13:26:25 2026] PHP Warning:  session_start(): open(C:\xampp\tmp\sess_udvhld2ama913kkhodo1juar4l, O_RDWR) failed: Permission denied (13) in C:\Users\BENLI\Desktop\site\app\Legacy\header-fragment.php on line 3
+[Fri May  8 13:26:25 2026] PHP Warning:  session_start(): Failed to read session data: files (path: C:\xampp\tmp) in C:\Users\BENLI\Desktop\site\app\Legacy\header-fragment.php on line 3
+[Fri May  8 13:26:25 2026] 127.0.0.1:63215 [200]: GET /kredi-teklifleri
+[Fri May  8 13:26:25 2026] 127.0.0.1:63215 Closing
+[Fri May  8 13:26:25 2026] 127.0.0.1:63218 Accepted
